@@ -1,1 +1,0 @@
-import{y as e}from"./use-primitive-DERTo7Va.js";function t(t,n){return e([...t.parts()].filter(e=>e.slot===n&&!!e.el?.isConnected)).map(({el:e,key:t,props:n})=>({el:e,key:t,props:n}))}export{t};
